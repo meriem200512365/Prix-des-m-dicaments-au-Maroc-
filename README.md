@@ -90,4 +90,3 @@ Il s'exécute en local (Jupyter) ou sur Google Colab.
 ## Limites
 Données de 2014 ; fichier de petite taille ; pas de volumes de vente ni de classe thérapeutique ; flux simulé.
 Les résultats illustrent une méthode et ne constituent pas un avis officiel sur les prix.
-#
