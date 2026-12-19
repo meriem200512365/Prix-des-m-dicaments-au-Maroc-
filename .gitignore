@@ -1,0 +1,30 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+.vscode/
+
+# Generated application/model artifacts
+outputs/
+models/
+
+# Spark/data runtime artifacts
+data/lake/
+data/checkpoint*/
+data/stream_input_demo/
+{data
+derby.log
+metastore_db/
+spark-warehouse/
+*.crc
+
+# OS/editor files
+.DS_Store
+Thumbs.db
