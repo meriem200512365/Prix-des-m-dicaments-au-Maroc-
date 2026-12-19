@@ -1,0 +1,60 @@
+{
+  "n_clean": 5709,
+  "n_train": 4577,
+  "n_test": 1132,
+  "models": [
+    {
+      "modele": "Baseline (moyenne par forme)",
+      "rmse": 1.0892908518490172,
+      "mae": 0.8124289267311676,
+      "r2": 0.2661527493971033,
+      "mdape": 0.5794007378338735,
+      "fit_seconds": 0.6
+    },
+    {
+      "modele": "Régression linéaire (Ridge)",
+      "rmse": 0.8739333604547711,
+      "mae": 0.6260602970135104,
+      "r2": 0.5276383895727025,
+      "mdape": 0.4227359500723593,
+      "fit_seconds": 8.5
+    },
+    {
+      "modele": "Random Forest (CV 3 plis)",
+      "rmse": 0.7331531472124719,
+      "mae": 0.5058528023145021,
+      "r2": 0.6675645226869507,
+      "mdape": 0.36025748695613036,
+      "fit_seconds": 153.4,
+      "params": {
+        "numTrees": 60,
+        "maxDepth": 12
+      }
+    },
+    {
+      "modele": "Gradient-Boosted Trees",
+      "rmse": 0.7446851582387509,
+      "mae": 0.4849841002112934,
+      "r2": 0.6570242965887714,
+      "mdape": 0.30229580503334375,
+      "fit_seconds": 42.7,
+      "params": {
+        "maxIter": 60,
+        "maxDepth": 5
+      }
+    }
+  ],
+  "best": "Random Forest (CV 3 plis)",
+  "oof": {
+    "modele": "OOF (5 plis)",
+    "rmse": 0.7424855614359009,
+    "mae": 0.5139819237045256,
+    "r2": 0.6804474372408962,
+    "mdape": 0.3528143206528356,
+    "fit_seconds": 0.0
+  },
+  "sigma": 0.7319746129418848,
+  "z_threshold": 2.5,
+  "n_anomalies": 196,
+  "share_anomalies": 0.034331756875109476
+}

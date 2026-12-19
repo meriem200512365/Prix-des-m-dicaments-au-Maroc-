@@ -1,0 +1,17 @@
+{
+  "n": 5709,
+  "n_dci": 1094,
+  "n_formes": 177,
+  "pct_generiques": 49.5,
+  "pct_rembourses": 68.1,
+  "ppv_median": 70.0,
+  "ppv_moyen": 326.48,
+  "n_brut": 5917,
+  "n_rejetes": 208,
+  "savings": {
+    "n_groupes": 304,
+    "econ_moy_pct": 21.8,
+    "econ_totale_dh": 38810.0,
+    "n_groupes_econ": 262
+  }
+}

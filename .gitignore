@@ -11,12 +11,7 @@ __pycache__/
 !.env.example
 .vscode/
 
-# Generated application/model artifacts
-outputs/
-models/
-
 # Spark/data runtime artifacts
-data/lake/
 data/checkpoint*/
 data/stream_input_demo/
 {data

@@ -1,0 +1,41 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+[simulateur] lot 1/16 déposé (369 lignes)
+[simulateur] lot 2/16 déposé (370 lignes)
+[Stage 0:>                                                          (0 + 1) / 1]                                                                                [simulateur] lot 3/16 déposé (370 lignes)
+[simulateur] lot 4/16 déposé (370 lignes)
+[Stage 3:>                                                          (0 + 1) / 1]                                                                                [simulateur] lot 5/16 déposé (370 lignes)
+[simulateur] lot 6/16 déposé (369 lignes)
+[Stage 4:>                                                          (0 + 1) / 1]                                                                                [simulateur] lot 7/16 déposé (370 lignes)
+[simulateur] lot 8/16 déposé (370 lignes)
+[simulateur] lot 9/16 déposé (370 lignes)
+[simulateur] lot 10/16 déposé (370 lignes)
+[Stage 26:>                                                         (0 + 1) / 1]                                                                                [simulateur] lot 11/16 déposé (369 lignes)
+[Stage 29:>                                                         (0 + 2) / 2][Stage 29:=============================>                            (1 + 1) / 2][Stage 30:>                                                         (0 + 8) / 8][simulateur] lot 12/16 déposé (370 lignes)
+                                                                                [Stage 32:>                                                         (0 + 8) / 8][Stage 32:==============>                                           (2 + 6) / 8][Stage 33:>                                                         (0 + 8) / 8][Stage 33:=======>                                                  (1 + 7) / 8]                                                                                [simulateur] lot 13/16 déposé (370 lignes)
+[simulateur] lot 14/16 déposé (370 lignes)
+[simulateur] lot 15/16 déposé (370 lignes)
+[simulateur] lot 16/16 déposé (370 lignes)
+[Stage 37:>                                                         (0 + 1) / 1][Stage 38:>                                                         (0 + 8) / 8][Stage 38:=============================>                            (4 + 4) / 8]                                                                                [Stage 41:>                                                         (0 + 8) / 8]                                                                                [Stage 47:>                                                         (0 + 8) / 8]                                                                                [streaming] lot 0: 369 lignes reçues, 351 retenues (cumul 351)
+[Stage 64:>                                                         (0 + 8) / 8]                                                                                [streaming] lot 1: 370 lignes reçues, 360 retenues (cumul 711)
+[streaming] lot 2: 370 lignes reçues, 357 retenues (cumul 1068)
+[streaming] lot 3: 370 lignes reçues, 358 retenues (cumul 1426)
+[streaming] lot 4: 370 lignes reçues, 358 retenues (cumul 1784)
+[Stage 132:>                                                        (0 + 8) / 8]                                                                                [streaming] lot 5: 369 lignes reçues, 355 retenues (cumul 2139)
+[streaming] lot 6: 370 lignes reçues, 351 retenues (cumul 2490)
+[Stage 166:=================================================>       (7 + 1) / 8]                                                                                [streaming] lot 7: 370 lignes reçues, 358 retenues (cumul 2848)
+[streaming] lot 8: 370 lignes reçues, 359 retenues (cumul 3207)
+[streaming] lot 9: 370 lignes reçues, 358 retenues (cumul 3565)
+[streaming] lot 10: 369 lignes reçues, 362 retenues (cumul 3927)
+[streaming] lot 11: 370 lignes reçues, 357 retenues (cumul 4284)
+[streaming] lot 12: 370 lignes reçues, 353 retenues (cumul 4637)
+[streaming] lot 13: 370 lignes reçues, 361 retenues (cumul 4998)
+[streaming] lot 14: 370 lignes reçues, 353 retenues (cumul 5351)
+[streaming] lot 15: 370 lignes reçues, 358 retenues (cumul 5709)
+Terminé : 16 lots, 5709 médicaments dans le data lake.
+Op‚ration r‚ussieÿ: le processus de PID 3424 (processus enfant de PID 29180) a ‚t‚
+arrˆt‚.
+Op‚ration r‚ussieÿ: le processus de PID 29180 (processus enfant de PID 20740) a ‚t‚
+arrˆt‚.
+Op‚ration r‚ussieÿ: le processus de PID 20740 (processus enfant de PID 33732) a ‚t‚
+arrˆt‚.
