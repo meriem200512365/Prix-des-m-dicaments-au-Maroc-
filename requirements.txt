@@ -1,9 +1,6 @@
 pyspark==3.5.3
-pandas>=2.0
-openpyxl>=3.1
-numpy>=1.26
-pyarrow>=14
-streamlit>=1.50
-plotly>=5.20
-matplotlib>=3.8
-jupyter
+pandas==2.2.3
+numpy==1.26.4
+pyarrow==17.0.0
+streamlit==1.50.0
+plotly==5.24.1
